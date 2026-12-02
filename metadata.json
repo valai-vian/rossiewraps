@@ -1,0 +1,6 @@
+{
+  "name": "BlissWrap Custom Studio",
+  "description": "Handcrafted custom gift bouquets stuffed with gourmet chocolates, artisan earrings, plush toys, and heartfelt wishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
